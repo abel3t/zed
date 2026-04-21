@@ -20,14 +20,14 @@
 
 ; Function and method calls
 (call_expression
-  function: (identifier) @function)
+  function: (identifier) @function.call)
 
 (call_expression
   function: (member_expression
     property: [
       (property_identifier)
       (private_property_identifier)
-    ] @function.method))
+    ] @function.method.call))
 
 (new_expression
   constructor: (identifier) @type)
